@@ -18,9 +18,11 @@ Before installing this gem, please make sure that below systems are up and runni
 [Patchwork Dashboard](https://github.com/patchwork-hub/patchwork_dashboard/blob/main/README.md)
 
 1. Add this line to your Mastodon application's Gemfile:
+
 `gem "content_filters", git: "https://github.com/patchwork-hub/content_filters"`
 
 2. Execute to install the gem:
+
 `$ bundle install`
 
 3. After installing the gem, restart your application to load it in your application.
